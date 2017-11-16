@@ -38,8 +38,8 @@ Running 10s test @ http://127.0.0.1:8080
      90%    3.02ms
      99%    7.60ms
   9079097 requests in 10.08s, 441.58MB read
-Requests/sec: 900745.44
-Transfer/sec:     43.81MB
+Requests/sec: 912832.31
+Transfer/sec:     40.90MB
 ```
 
 **What do we see?**
